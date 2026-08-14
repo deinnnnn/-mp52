@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Activity 2 - Search for a Value</title>
+</head>
+<body>
+
+    <h1>Activity 2: Search for a Value</h1>
+
+    <script>
+
+        // Ask the user to enter an array
+        let input = prompt("Enter numbers separated by commas:");
+
+        // Convert the input into an array
+        let array = input.split(",").map(Number);
+
+        // Ask the user for the value to search
+        let searchValue = Number(prompt("Enter the value to search:"));
+
+        let found = false;
+
+        // Check every array element manually
+        for (let i = 0; i < array.length; i++) {
+
+            if (array[i] === searchValue) {
+
+                document.write(
+                    "Value " + searchValue +
+                    " found at index " + i + ".<br>"
+                );
+
+                found = true;
+            }
+        }
+
+        // Display message if the value does not exist
+        if (found === false) {
+
+            document.write(
+                "Value " + searchValue +
+                " does not exist in the array."
+            );
+        }
+
+    </script>
+
+</body>
+</html>
